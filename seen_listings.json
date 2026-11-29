@@ -8001,5 +8001,47 @@
     "zona": "Santa Maria de Getxo, Getxo",
     "first_seen": "2026-11-28",
     "nota": "Descartado: 348.000e sobre presupuesto (100m2, 1a planta, ascensor, 3hab/1bano, terraza cerrada); sin fecha de publicacion visible"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/bilbao/heating-parking-terrace-lift/191517590/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda, Deusto",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 519.000e muy sobre presupuesto (103m2, 3a planta, ascensor, 3hab/2banos, con terraza)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/bilbao/san-ignacio-elorrieta/191514415/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 260.000e, 73m2, 3a planta, sin ascensor, 3hab/1bano, para reformar, sin balcon/terraza confirmado y sin mencion de metro cercano"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/lift/191515019/d",
+    "portal": "Fotocasa",
+    "zona": "Astrabudua, Erandio",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 194.900e, 68m2, 2a planta, ascensor, 3hab/1bano, reforma integral, solo vistas a zonas verdes sin balcon/terraza confirmado y sin mencion de metro"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-garden-lift-not-furnished/191517619/d",
+    "portal": "Fotocasa",
+    "zona": "Negurigane-Peruri, Leioa",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 410.000e muy sobre presupuesto (130m2, 1a planta, ascensor, 4hab/3banos, jardin comunitario sin balcon/terraza privado)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/getxo/not-furnished/191518976/d",
+    "portal": "Fotocasa",
+    "zona": "Las Arenas Centro, Getxo",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 360.000e sobre presupuesto (80m2, 1a planta, 3hab/2banos, balcon/terraza no mencionado)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/lift/191516039/d",
+    "portal": "Fotocasa",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-11-29",
+    "nota": "Descartado: 289.000e, 76m2, 3a planta, ascensor, 3hab/1bano, cerca de metro Elkano, pero balcon/terraza no mencionado"
   }
 ]
