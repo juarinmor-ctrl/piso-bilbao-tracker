@@ -8043,5 +8043,33 @@
     "zona": "Centro, Barakaldo",
     "first_seen": "2026-11-29",
     "nota": "Descartado: 289.000e, 76m2, 3a planta, ascensor, 3hab/1bano, cerca de metro Elkano, pero balcon/terraza no mencionado"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-trastero-ascensor/191496084/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-11-30",
+    "nota": "Descartado: 445.000e muy sobre presupuesto (105m2, 6a planta, 3hab/2banos, publicado hace 4 dias, fuera de ventana 24-48h)"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-terraza-ascensor/191414374/d",
+    "portal": "Fotocasa",
+    "zona": "Ribera Ramon Sota-Llano, Erandio",
+    "first_seen": "2026-11-30",
+    "nota": "Descartado: 270.000e con terraza (103m2, 3hab/2banos) pero publicado hace 13 dias, fuera de ventana 24-48h; condiciones solo por telefono, no verificables"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/heating-terrace-lift/191521871/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-11-30",
+    "nota": "Descartado: 315.000e sobre presupuesto y solo 2 habitaciones (79m2, 1a planta, terraza, 2banos); unico resultado real del filtro 48h de Fotocasa para Barakaldo"
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/calle-dolores-ibarruri/lasesarre/barakaldo/2bbdf3da-85c6-4606-a998-cdcbe4cf0833/d",
+    "portal": "Habitaclia",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-11-30",
+    "nota": "Descartado: 259.900e, 85m2, 3a planta, ascensor, 3hab/1bano, balcon explicito, pero sin fecha de publicacion verificable ni distancia concreta a metro confirmada"
   }
 ]
