@@ -8071,5 +8071,26 @@
     "zona": "Lasesarre, Barakaldo",
     "first_seen": "2026-11-30",
     "nota": "Descartado: 259.900e, 85m2, 3a planta, ascensor, 3hab/1bano, balcon explicito, pero sin fecha de publicacion verificable ni distancia concreta a metro confirmada"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/getxo/heating-box-room-lift-furnished/191541119/d",
+    "portal": "Fotocasa",
+    "zona": "Getxo",
+    "first_seen": "2026-12-01",
+    "nota": "Descartado: 707.750e muy sobre presupuesto (150m2, 3hab/3banos, publicado hace 8h, sin terraza/balcon confirmado)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/heating-parking-box-room-lift-not-furnished/191537314/d",
+    "portal": "Fotocasa",
+    "zona": "El Desierto Plaza-Lasesarre, Barakaldo",
+    "first_seen": "2026-12-01",
+    "nota": "Descartado: 390.000e sobre presupuesto (95m2, 3hab/2banos, con balcon, publicado hace 12h)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/bilbao/heating-parking-terrace-lift-furnished-television-internet/191538949/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda, Deusto",
+    "first_seen": "2026-12-01",
+    "nota": "Descartado: 499.000e muy sobre presupuesto (105m2, 3hab/2banos, con balcon, publicado hace 11h)"
   }
 ]
