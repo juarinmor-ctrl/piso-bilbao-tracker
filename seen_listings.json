@@ -8113,5 +8113,33 @@
     "zona": "Erandio",
     "first_seen": "2026-12-02",
     "nota": "Descartado: 230.000e dentro de presupuesto pero sin balcon/terraza mencionado (68m2, 3hab/1bano, 2a planta, sin ascensor mencionado, a 1 min andando del metro Erandio, publicado ayer, para reforma integral)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/bilbao/heating-terrace-lift/191556871/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-03",
+    "nota": "Descartado: 358.000e sobre presupuesto (95m2, 4hab/1bano, 5a planta, con ascensor, terraza cerrada, publicado hace 17h)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-lift-furnished/191557888/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-03",
+    "nota": "Descartado: 320.000e sobre presupuesto y solo 2 habitaciones (69m2, 2hab/1bano, 2a planta, con ascensor, terraza cerrada, publicado hace 16h)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/getxo/heating-terrace-lift-not-furnished/191559887/d",
+    "portal": "Fotocasa",
+    "zona": "Romo-Las Arenas, Getxo",
+    "first_seen": "2026-12-03",
+    "nota": "Descartado: 400.000e muy sobre presupuesto (117m2, 3hab/1bano, 5a planta, gran terraza, ascensor no especificado, publicado hace 13h)"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/terrace-lift-furnished/191548461/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-03",
+    "nota": "Reportado con reserva: 199.000e dentro de presupuesto (70m2, 3hab/1bano, 1a planta, con ascensor, terraza confirmada como caracteristica formal, amueblado, publicado ayer). Distancia a metro NO verificada (anuncio solo dice 'bien comunicada', sin estacion ni tiempo; calle del anuncio -Goya Kalea/Francisco Goya- no coincide con el callejero oficial de Barakaldo, que registra 'Francisco Gomez Kalea'). Agencia Inmobiliaria Zubialde, ref 5035, 30 fotos, certificado energetico G."
   }
 ]
