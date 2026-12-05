@@ -8190,5 +8190,23 @@
     "zona": "Las Arenas, Getxo",
     "first_seen": "2026-12-04",
     "nota": "Descartado: 295.400e (71m2, ~3hab/1bano), sin balcon/terraza mencionado, 4 dias en mercado -fuera de ventana 24-48h-, cerca de metro Areeta."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/seber-altube-kalea/deusto/bilbao/061b31b9-4dcb-41ae-a9db-9afe01897606/d",
+    "portal": "Habitaclia (Inmobiliaria Avenida 155)",
+    "zona": "Deusto (San Ignacio - Elorrieta), Bilbao",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/llano-62/lutxana-llano/barakaldo/8febb204-981e-4158-9f26-971756309f01/d",
+    "portal": "Habitaclia (Inmorenueva)",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/lasesarre/barakaldo/1e4e2ac6-a740-4686-9939-dd9bae3fa17e/d",
+    "portal": "Habitaclia (Inmobiliaria Fueros 20)",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-05"
   }
 ]
