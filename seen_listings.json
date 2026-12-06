@@ -8208,5 +8208,12 @@
     "portal": "Habitaclia (Inmobiliaria Fueros 20)",
     "zona": "Lasesarre, Barakaldo",
     "first_seen": "2026-12-05"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42001465",
+    "portal": "Trovimap",
+    "zona": "Erandio",
+    "first_seen": "2026-12-06",
+    "nota": "Descartado: es una casa rustica de piedra de 1920 para reformar (no piso/apartamento), sin balcon/terraza mencionado, sin ascensor; 140.000e por 90m2 (precio bajo coherente con estado para reformar, no anomalo)"
   }
 ]
