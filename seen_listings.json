@@ -8215,5 +8215,166 @@
     "zona": "Erandio",
     "first_seen": "2026-12-06",
     "nota": "Descartado: es una casa rustica de piedra de 1920 para reformar (no piso/apartamento), sin balcon/terraza mencionado, sin ascensor; 140.000e por 90m2 (precio bajo coherente con estado para reformar, no anomalo)"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/475016-41976166",
+    "portal": "Trovimap",
+    "zona": "Romo, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: sin balcon/terraza indicado; 295.400e, 70m2, 3hab/1bano"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-41914510",
+    "portal": "Trovimap",
+    "zona": "La Rosaleda, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 490.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42003111",
+    "portal": "Trovimap",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 505.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41983365",
+    "portal": "Trovimap",
+    "zona": "Arrigunaga, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 590.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41983343",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 575.000e, sobre presupuesto (con terraza)"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982582",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 370.000e, sobre presupuesto (con terraza)"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982670",
+    "portal": "Trovimap",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 390.000e, sobre presupuesto (con terraza)"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41983484",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 660.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-41703469",
+    "portal": "Trovimap",
+    "zona": "La Rosaleda, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 520.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-40503137",
+    "portal": "Trovimap",
+    "zona": "Arrigunaga, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 590.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-41848040",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 530.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-41972797",
+    "portal": "Trovimap",
+    "zona": "Algorta centro, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 385.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982325",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 330.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982884",
+    "portal": "Trovimap",
+    "zona": "Romo, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 425.000e, sobre presupuesto, es adosado (tipo excluido)"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982634",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 380.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41919115",
+    "portal": "Trovimap",
+    "zona": "Arrigunaga, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 325.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982730",
+    "portal": "Trovimap",
+    "zona": "Basagoiti, Getxo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 395.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41981496",
+    "portal": "Trovimap",
+    "zona": "Rontegi, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 249.000e, 7 dias en mercado, fuera de ventana 24-48h"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/311088-41967665",
+    "portal": "Trovimap",
+    "zona": "Rontegi, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: mismo piso que 382244-41981496 anunciado por otra agencia, 249.000e, 11 dias en mercado, fuera de ventana"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/479994-41914508",
+    "portal": "Trovimap",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 519.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-41872002",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 380.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-41792257",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: sin balcon/terraza indicado; 279.000e, 90m2, 3hab/1bano"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/482905-39605165",
+    "portal": "Trovimap",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-07",
+    "nota": "Descartado: 420.000e, sobre presupuesto"
   }
 ]
