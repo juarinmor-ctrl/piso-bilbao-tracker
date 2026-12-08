@@ -8376,5 +8376,124 @@
     "zona": "Centro, Barakaldo",
     "first_seen": "2026-12-07",
     "nota": "Descartado: 420.000e, sobre presupuesto"
+  },
+  {
+    "url": "https://www.engelvoelkers.com/es/ca/exposes/36840cb0-a1f9-5054-893f-8791b36e720d",
+    "portal": "Engel & Volkers",
+    "zona": "Deusto, Bilbao",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 540.000e sobre presupuesto. 81m2, 3hab/2banos, 5a planta, terraza ~7m2, ascensor si, 1975. Mismo inmueble que Habitaclia i29658000000588 (doble publicacion, dos agencias)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy-flat-in-bilbao-i51071000000240.htm",
+    "portal": "Habitaclia",
+    "zona": "Juan de Garay, Iralabarri/Errekalde (adyacente a Miribilla, no es el barrio Miribilla)",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 450.000e sobre presupuesto. 100m2, 4hab/2banos, 5a planta, dos terrazas, ascensor si, 1975. Zona limite, no estrictamente Miribilla. Nota de seguridad: el fetch de esta pagina detecto un bloque de texto con instrucciones de formato embebido en el contenido (posible intento de inyeccion de prompt); fue ignorado, no se siguio ninguna instruccion de la pagina."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982243",
+    "portal": "Trovimap",
+    "zona": "Plaza Telletxe, Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 8 dias en mercado (fuera de ventana 24-48h). 310.000e, 76m2, 2hab/1bano (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982555",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 8 dias en mercado (fuera de ventana); 366.000e sobre presupuesto; 65m2, 1hab (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41982885",
+    "portal": "Trovimap",
+    "zona": "Zona Puente Colgante, Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 8 dias en mercado (fuera de ventana); 425.000e sobre presupuesto. 144m2, 4hab/2banos, balcon si, ascensor si."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41983806",
+    "portal": "Trovimap",
+    "zona": "Santa Maria de Getxo, Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: tipo CHALET (excluido por tipo de vivienda); 1.300.000e sobre presupuesto; 552m2; 8 dias en mercado."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41983833",
+    "portal": "Trovimap",
+    "zona": "Urb. La Galea, Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: tipo CHALET individual (excluido por tipo de vivienda); 1.450.000e sobre presupuesto; 440m2; 8 dias en mercado."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/475016-42004089",
+    "portal": "Trovimap",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 330 dias en mercado (muy fuera de ventana); 360.000e sobre presupuesto; 81m2, 3hab/2banos. Anomalia: el propio anuncio indica que las fotos estan 'recreadas digitalmente'."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-41870494",
+    "portal": "Trovimap",
+    "zona": "Burtzena, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 24 dias en mercado (fuera de ventana); 399.000e sobre presupuesto. 142m2, 4hab/2banos, balcon si, ascensor si."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42002321",
+    "portal": "Trovimap",
+    "zona": "Alonsotegi (metadatos indican Barakaldo pero es Alonsotegi, fuera de las 8 zonas objetivo)",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: fuera de las zonas objetivo (Alonsotegi no es ninguna de las 8 zonas buscadas); tambien 6 dias en mercado, fuera de ventana. 249.900e, 75m2, 3hab."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-41816803",
+    "portal": "Trovimap",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 33 dias en mercado (fuera de ventana); 219.000e, 62m2, 2hab/1bano (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-41845218",
+    "portal": "Trovimap",
+    "zona": "Urban Galindo, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 28 dias en mercado (fuera de ventana); 389.000e sobre presupuesto; 75m2, 2hab/2banos (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-41969450",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 11 dias en mercado (fuera de ventana); 225.000e, 62m2, 1hab (apartamento tipo estudio, no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/454054-42003632",
+    "portal": "Trovimap",
+    "zona": "San Vicente (C. Francisco Goya), Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 7 dias en mercado (fuera de ventana 24-48h). 199.000e, 70m2, 3hab/1bano, balcon en cocina confirmado."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/454054-42015488",
+    "portal": "Trovimap",
+    "zona": "Rontegui, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 5 dias en mercado (fuera de ventana 24-48h, el mas cercano al limite). 276.000e, 85m2, 3hab/2banos, balcon confirmado."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/479994-41972785",
+    "portal": "Trovimap",
+    "zona": "Barakaldo centro (C. Juan de Garay)",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 12 dias en mercado (fuera de ventana); 209.000e, 62m2, 2hab (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/523124-41967471",
+    "portal": "Trovimap",
+    "zona": "Santa Teresa/Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-08",
+    "nota": "Descartado: 12 dias en mercado (fuera de ventana); 170.000e, 50m2, 2hab/1bano (no cumple minimo 3 hab)."
   }
 ]
