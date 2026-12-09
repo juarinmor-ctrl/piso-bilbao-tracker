@@ -8495,5 +8495,40 @@
     "zona": "Santa Teresa/Bagatza-San Vicente, Barakaldo",
     "first_seen": "2026-12-08",
     "nota": "Descartado: 12 dias en mercado (fuera de ventana); 170.000e, 50m2, 2hab/1bano (no cumple minimo 3 hab)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/507453-42039030",
+    "portal": "Trovimap",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-09",
+    "nota": "Descartado: 3 dias en mercado (dentro de ventana) pero sin terraza/balcon mencionado; ademas es venta de nuda propiedad (no pleno dominio) y descripcion vacia/sin texto (anomalia: solo datos basicos, 20 fotos). 279.000e, 90m2, 4hab/1bano, 7a planta, ascensor si."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42033871",
+    "portal": "Trovimap",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-09",
+    "nota": "Descartado: 391.500e sobre presupuesto (300.000e maximo); 143m2, 3hab/2banos."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42001265",
+    "portal": "Trovimap",
+    "zona": "Max Center, Barakaldo",
+    "first_seen": "2026-12-09",
+    "nota": "Descartado: 7 dias en mercado (fuera de ventana 24-48h); sin terraza/balcon mencionado. Precio 124.500e muy por debajo de mercado para la zona (1.617e/m2 vs ~2.900e/m2 medio en Barakaldo) -posible anomalia, piso de 1961 de 77m2, 4hab(3 segun descripcion)/1bano, sin ascensor indicado."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-42003462",
+    "portal": "Trovimap",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-09",
+    "nota": "Descartado: 57 dias en mercado (muy fuera de ventana 24-48h), aunque cumplia presupuesto (285.000e), habitaciones, bano, terraza y ascensor. 87m2, 3hab/1bano, 2a planta, con terraza y ascensor a cota 0."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/311088-41989676",
+    "portal": "Trovimap",
+    "zona": "Alonsotegi",
+    "first_seen": "2026-12-09",
+    "nota": "Descartado: Alonsotegi no es una de las zonas objetivo (aparecio en busqueda de Barakaldo por proximidad); ademas 9 dias en mercado (fuera de ventana 24-48h). 249.900e, 75m2, 3hab/1bano, 6a planta con terraza/balcon, ascensor si, año 1978."
   }
 ]
