@@ -8530,5 +8530,19 @@
     "zona": "Alonsotegi",
     "first_seen": "2026-12-09",
     "nota": "Descartado: Alonsotegi no es una de las zonas objetivo (aparecio en busqueda de Barakaldo por proximidad); ademas 9 dias en mercado (fuera de ventana 24-48h). 249.900e, 75m2, 3hab/1bano, 6a planta con terraza/balcon, ascensor si, año 1978."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/amueblado/191612886/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio, Bilbao",
+    "first_seen": "2026-12-10",
+    "nota": "VALIDO - reportado en ejecucion 2026-12-10. Anunciante Inmobiliaria Apodaca. 274.000e, 3 hab, 1 bano, 2a planta, SIN ascensor, antiguedad 70-100 anos, a reformar (certificacion energetica G), terraza confirmada en descripcion. Publicado 'hace 12 horas' en el momento de la busqueda. Discrepancia de superficie entre ficha (82m2) y descripcion (70m2), sin indicar fraude (21 fotos, descripcion completa). Direccion exacta no publica (zona Antonio Guezala Margolariaren Kalea aprox., San Ignacio-Elorrieta); cercania a metro San Ignacio/Sarriko mencionada en el propio anuncio pero no medida de forma independiente."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion/191566823/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta/Deusto, Bilbao",
+    "first_seen": "2026-12-10",
+    "nota": "NO cumple 24-48h real: 298.000e, 82m2, 3 hab, 1 bano, 1a planta, balcon, Seber Altube Kalea. Marcado 'hace 6 dias (Top+)' en Fotocasa, pero es el MISMO inmueble ya registrado el 2026-12-05 via Habitaclia (misma calle/precio/m2/hab/banos), re-indexado por Fotocasa con ID nuevo. Se registra para no re-evaluarlo."
   }
 ]
