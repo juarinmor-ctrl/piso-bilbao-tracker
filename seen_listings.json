@@ -8544,5 +8544,26 @@
     "zona": "San Ignacio-Elorrieta/Deusto, Bilbao",
     "first_seen": "2026-12-10",
     "nota": "NO cumple 24-48h real: 298.000e, 82m2, 3 hab, 1 bano, 1a planta, balcon, Seber Altube Kalea. Marcado 'hace 6 dias (Top+)' en Fotocasa, pero es el MISMO inmueble ya registrado el 2026-12-05 via Habitaclia (misma calle/precio/m2/hab/banos), re-indexado por Fotocasa con ID nuevo. Se registra para no re-evaluarlo."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-ascensor-amueblado/191612763/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-11",
+    "nota": "Descartado: supera presupuesto (420.000e > 300.000e). 98m2, 4hab, 1bano+aseo, 6a planta con ascensor, 2 balcones con vistas a la ria, Lehendakari Aguirre. Publicado 'Ayer' (dentro de ventana 24-48h)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza/191620027/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda/Sarriko, Bilbao",
+    "first_seen": "2026-12-11",
+    "nota": "Descartado: supera presupuesto (385.000e > 300.000e). 98m2, 3hab, 2banos, 4a planta, Plaza Celestino Maria del Arenal, a 2 min de metro Sarriko segun el anuncio. Publicado 'hace 17 horas', el mas reciente de todo el barrido de hoy."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/amueblado/191617932/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-11",
+    "nota": "Descartado: sin balcon/terraza explicito (solo 'patio' interior mencionado). Ibarra Kalea 10, 225.000e, 67m2, 3hab/1bano, 2a planta sin ascensor, a 1 min de metro segun el anuncio (Inmobiliaria Aldekoane). Publicado 'hace 20 horas'."
   }
 ]
