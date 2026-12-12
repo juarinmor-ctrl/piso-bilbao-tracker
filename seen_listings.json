@@ -8565,5 +8565,54 @@
     "zona": "Erandio",
     "first_seen": "2026-12-11",
     "nota": "Descartado: sin balcon/terraza explicito (solo 'patio' interior mencionado). Ibarra Kalea 10, 225.000e, 67m2, 3hab/1bano, 2a planta sin ascensor, a 1 min de metro segun el anuncio (Inmobiliaria Aldekoane). Publicado 'hace 20 horas'."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/ascensor-amueblado/191627217/d",
+    "portal": "Fotocasa",
+    "zona": "Iturribide Kalea, Iturralde, Bilbao",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: barrio Iturralde no es ninguna de las 8 zonas objetivo (Sarriko/San Ignacio/Deusto/Miribilla/Erandio/Leioa/Getxo/Barakaldo). Por lo demas casi encajaria (250.000e, 78m2, 3hab/1bano, 5a planta con ascensor, publicado 'hace 19h'), pero solo tiene una pequena terraza cerrada en un dormitorio (no un balcon/terraza claro) y no se menciona cercania a metro."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/no-amueblado/191612349/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio (centro)",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: sin balcon/terraza mencionado. 225.000e (bajo de 235.000e), 75m2, 3hab/1bano, 2a planta sin ascensor, a reformar, publicado 'hace 2 dias'. Sin mencion de cercania a metro."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/trastero/191624510/d",
+    "portal": "Fotocasa",
+    "zona": "Romo, Getxo",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: sin balcon/terraza mencionado. 295.400e, 70m2, 3hab/1bano, planta baja sin ascensor, con trastero ~9m2, publicado 'Ayer'. Sin mencion de cercania a metro. Precio justo por debajo del limite."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191624715/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui - Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: sin balcon/terraza mencionado. 255.000e, 82m2, 3hab/1bano, 5a planta con ascensor (a cota cero), publicado 'Ayer'. Menciona metro Fueros cerca de la inmobiliaria pero no confirma cercania de la vivienda."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-trastero/191622336/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: sin balcon/terraza mencionado. 205.000e, 69m2, 3hab/1bano, 3a planta sin ascensor, publicado 'Ayer'. Cerca de Hospital de Cruces y 'muy cerca' de estacion de metro pero sin especificar parada ni tiempo andando."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/ascensor-amueblado-television/191617886/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia - Retuerto - Kareaga, Barakaldo",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: sin balcon/terraza mencionado. 290.000e, 75m2, ficha indica 4hab pero descripcion dice 3 habitaciones+sala (ambiguo), 1 bano, 5a planta con ascensor, publicado 'Ayer'. Sin mencion de cercania a metro."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/lasesarre/191617425/d",
+    "portal": "Fotocasa",
+    "zona": "Lasesarre/Urban-Galindo, Barakaldo",
+    "first_seen": "2026-12-12",
+    "nota": "Descartado: INMUEBLE SIN POSESION, no se puede visitar ('producto para inversores'). 275.000e, 100m2 construidos/77m2 utiles, 3hab/2banos, 6a planta (ficha dice sin ascensor, descripcion dice con ascensor -contradictorio-), publicado 'Ayer'. Sin balcon/terraza mencionado. Metro citado solo como 'a 15 min en coche o metro de Bilbao', sin parada ni confirmacion de distancia andando."
   }
 ]
