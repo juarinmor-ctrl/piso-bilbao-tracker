@@ -8614,5 +8614,19 @@
     "zona": "Lasesarre/Urban-Galindo, Barakaldo",
     "first_seen": "2026-12-12",
     "nota": "Descartado: INMUEBLE SIN POSESION, no se puede visitar ('producto para inversores'). 275.000e, 100m2 construidos/77m2 utiles, 3hab/2banos, 6a planta (ficha dice sin ascensor, descripcion dice con ascensor -contradictorio-), publicado 'Ayer'. Sin balcon/terraza mencionado. Metro citado solo como 'a 15 min en coche o metro de Bilbao', sin parada ni confirmacion de distancia andando."
+  },
+  {
+    "url": "https://www.inmobiliariagalea.com/inmueble/piso-en-venta-en-romo-zona-metro-de-71-m2-con-3-dormitorios-bano-y-trastero-ref-la9-240319/",
+    "portal": "Inmobiliaria Galea (local, Getxo)",
+    "zona": "Romo, Getxo",
+    "first_seen": "2026-12-13",
+    "nota": "Descartado: sin balcon/terraza mencionado (solo trastero). 295.400e, 71m2, 3hab/1bano. Planta, ascensor y fecha de publicacion no indicados en la ficha."
+  },
+  {
+    "url": "https://chomon.net/inmueble/art-00110/",
+    "portal": "Inmobiliaria Chomon (local, Barakaldo)",
+    "zona": "Arteagabeitia, Barakaldo",
+    "first_seen": "2026-12-13",
+    "nota": "Descartado: sin balcon/terraza mencionado, sin planta/ascensor/fecha de publicacion indicados en la ficha. 250.000e, 74m2, 3hab/1bano. El filtro por ciudad de chomon.net no funciona (siempre devuelve el listado no filtrado), limitacion nueva detectada hoy."
   }
 ]
