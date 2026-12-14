@@ -8628,5 +8628,61 @@
     "zona": "Arteagabeitia, Barakaldo",
     "first_seen": "2026-12-13",
     "nota": "Descartado: sin balcon/terraza mencionado, sin planta/ascensor/fecha de publicacion indicados en la ficha. 250.000e, 74m2, 3hab/1bano. El filtro por ciudad de chomon.net no funciona (siempre devuelve el listado no filtrado), limitacion nueva detectada hoy."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-terraza-amueblado/191609294/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana - Llano, Barakaldo",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: fuera de ventana 24-48h (marcado 'hace 4 dias' en el listado de zona). 210.000e, 72m2, 3hab/1bano, 2a planta sin ascensor, terraza y balcon mencionados en descripcion ('orientacion sur y terraza'), antiguedad 70-100 anos. Direccion exacta no publica. Cumpliria precio/habitaciones/terraza si no fuera por la fecha; se registra para no reevaluarlo manana."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191612858/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia - Retuerto - Kareaga, Barakaldo",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: solo 2 habitaciones (minimo 3). 290.000e, 74m2, 2hab/1bano, balcon, hace 4 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-trastero-ascensor/191620205/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza - San Vicente, Barakaldo",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: solo 2 habitaciones y sin terraza/balcon indicado. 370.000e, 74m2, 2hab/2bano, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-ascensor/191619536/d",
+    "portal": "Fotocasa",
+    "zona": "Romo/Las Arenas, Getxo",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: supera presupuesto (485.000e > 300.000e). 110m2, 3hab/2bano, terraza acristalada, Calle Serantes, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/calefaccion-parking-terraza-trastero-zona-comunitaria-ascensor-amueblado/191619173/d",
+    "portal": "Fotocasa",
+    "zona": "Leioa",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: supera presupuesto (490.000e > 300.000e). 130m2, 3hab/2bano, terraza, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/calefaccion-ascensor-amueblado-internet/191625768/d",
+    "portal": "Fotocasa",
+    "zona": "Leioa",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: supera presupuesto (345.000e > 300.000e). 86m2, 3hab/1bano, balcon/terraza, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-terraza-trastero-ascensor/191618360/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: supera presupuesto (370.000e > 300.000e). 90m2, 3hab/2bano, terraza, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-jardin-terraza-trastero-ascensor/191624901/d",
+    "portal": "Fotocasa",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-14",
+    "nota": "Descartado: supera presupuesto ampliamente (720.000e > 300.000e). 105m2, 3hab/2bano, terraza, hace 3 dias."
   }
 ]
