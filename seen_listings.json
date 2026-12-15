@@ -8684,5 +8684,12 @@
     "zona": "Centro, Barakaldo",
     "first_seen": "2026-12-14",
     "nota": "Descartado: supera presupuesto ampliamente (720.000e > 300.000e). 105m2, 3hab/2bano, terraza, hace 3 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-patio-amueblado/191642844/d",
+    "portal": "Fotocasa (particular)",
+    "zona": "Avenida Askatasuna, Miribilla, Bilbao",
+    "first_seen": "2026-12-15",
+    "nota": "Descartado: publicado 'Ayer' (unico anuncio con fecha fresca <48h detectado hoy en las 8 zonas) y cumple precio/terraza (259.900e, 75m2, terraza de 7m2), pero solo tiene 2 habitaciones (minimo exigido: 3)."
   }
 ]
