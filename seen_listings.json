@@ -8691,5 +8691,26 @@
     "zona": "Avenida Askatasuna, Miribilla, Bilbao",
     "first_seen": "2026-12-15",
     "nota": "Descartado: publicado 'Ayer' (unico anuncio con fecha fresca <48h detectado hoy en las 8 zonas) y cumple precio/terraza (259.900e, 75m2, terraza de 7m2), pero solo tiene 2 habitaciones (minimo exigido: 3)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191662413/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-16",
+    "nota": "Cumple precio/hab/bano/balcon (245.000e, 75m2, 3hab/1bano, balcon, publicado hace 14h); planta inconsistente entre secciones del anuncio (11a / 10a-o-mas / superior-a-15); distancia a pie al metro Gurutzeta/Cruces no confirmada explicitamente en el anuncio."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/ascensor-no-amueblado/191656591/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza, Barakaldo",
+    "first_seen": "2026-12-16",
+    "nota": "Cumple precio/hab/bano/balcon (278.000e, 70m2, 3hab/1bano, 2a planta, balcon, publicado hace 19h); descripcion muy pobre; certificado energetico contradictorio (G y F); distancia a pie al metro Bagatza no confirmada explicitamente en el anuncio."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor-amueblado/191650382/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-16",
+    "nota": "Cumple precio/hab/bano/balcon (298.000e, 80m2, 3hab/1bano, 3a planta semi-exterior, balcon, publicado ayer); certificado energetico contradictorio (156 y 33 kgCO2/m2/ano); distancia a pie al metro Ansio/Barakaldo no confirmada explicitamente en el anuncio."
   }
 ]
