@@ -8712,5 +8712,68 @@
     "zona": "Rontegui-Pormetxeta, Barakaldo",
     "first_seen": "2026-12-16",
     "nota": "Cumple precio/hab/bano/balcon (298.000e, 80m2, 3hab/1bano, 3a planta semi-exterior, balcon, publicado ayer); certificado energetico contradictorio (156 y 33 kgCO2/m2/ano); distancia a pie al metro Ansio/Barakaldo no confirmada explicitamente en el anuncio."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-amueblado/191672812/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-17",
+    "nota": "Cumple TODOS los criterios (179.000e, 67m2, 3hab/1bano, 2a planta sin ascensor, balcon, Metro Llano a 6 min andando, publicado hace 12-13h); reportado como candidato valido en email del 2026-12-17. Anomalias senaladas: precio notablemente bajo para la zona/caracteristicas -mediana de 3hab en Barakaldo esa semana 245.000-298.000e-; certificado energetico contradictorio (en tramite segun descripcion pero etiqueta G con emision de 999 kgCO2/m2/ano, valor que parece un marcador de posicion); direccion exacta del piso no indicada (solo direccion de la oficina de la inmobiliaria)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191667253/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces / San Vicente de Barakaldo, Barakaldo",
+    "first_seen": "2026-12-17",
+    "nota": "Cumple precio (245.000e), 3hab/1bano y balcon, pero el anuncio NO indica distancia a pie a metro (criterio obligatorio no verificable); datos contradictorios de planta (11a vs 'superior a planta 15') y de barrio (Cruces vs San Vicente de Barakaldo)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-ascensor/191670758/d",
+    "portal": "Fotocasa",
+    "zona": "Plaza San Agustin, Erandio",
+    "first_seen": "2026-12-17",
+    "nota": "229.900e, 3hab/1bano, pero NO se confirma terraza/balcon (descrita como vivienda 'semi exterior'); no cumple el requisito obligatorio de balcon/terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/terraza-zona-comunitaria-ascensor-internet-no-amueblado/191673516/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-17",
+    "nota": "Precio 355.000e supera el maximo de 300.000e."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza-ascensor/191654146/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda, Bilbao",
+    "first_seen": "2026-12-17",
+    "nota": "Precio 385.000e supera el maximo; ademas Ibarrekolanda no es una de las 8 zonas permitidas."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza-ascensor/191645679/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda, Bilbao",
+    "first_seen": "2026-12-17",
+    "nota": "Mismo piso que 191654146 (probable duplicado, republicado por otra agencia del mismo grupo); mismo motivo de descarte (precio y zona no permitida)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/lamiako-txopoeta/191660313/d",
+    "portal": "Fotocasa",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-17",
+    "nota": "Cesion de remate (venta judicial): pago solo al contado, sin financiacion ni visitas previas, y el anuncio no indica m2/habitaciones/banos, por lo que no se pueden verificar los criterios minimos. Anomalia: tipo de venta atipico similar a subasta."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion/191656123/d",
+    "portal": "Fotocasa",
+    "zona": "Zuazo, Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-17",
+    "nota": "199.000e, 3hab/1bano, metro Juzgados a 10 min andando, pero NO se confirma terraza/balcon (no indicado) y no tiene ascensor."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor-amueblado/191659881/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-17",
+    "nota": "299.000e, 3hab/2banos, con ascensor, pero NO se confirma terraza/balcon (no indicado en el anuncio)."
   }
 ]
