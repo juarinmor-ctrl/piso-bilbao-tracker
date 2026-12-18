@@ -8775,5 +8775,33 @@
     "zona": "Cruces, Barakaldo",
     "first_seen": "2026-12-17",
     "nota": "299.000e, 3hab/2banos, con ascensor, pero NO se confirma terraza/balcon (no indicado en el anuncio)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/4aa2331e-5259-4afd-bde8-f5eb9e36141c/d",
+    "portal": "Habitaclia (EN)",
+    "zona": "Ribera Ramon Sota / Llano Hiribidea, Erandio",
+    "first_seen": "2026-12-18",
+    "nota": "Cumple precio/habitaciones/banos/terraza (270.000e, 103m2, 3hab/2banos, 2a planta, ascensor si, ano 2004, terraza y balcon) pero SIN fecha de publicacion/actualizacion verificable (Habitaclia no la expone) y SIN metro mencionado en la ficha (direccion aproximada, no exacta). No reportado como valido en ejecucion 2026-12-18."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lutxana-llano/barakaldo/8ec5c20d-ff12-48c2-b4ee-6f6f5c9dfe02/d",
+    "portal": "Habitaclia (EN)",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-18",
+    "nota": "Cumple precio/habitaciones (179.000e, 67m2, 3hab/1bano, 2a planta, sin ascensor, balcon) y menciona metro Llano a ~6 min, pero nombre de estacion dudoso y SIN fecha de publicacion verificable. Posible mismo inmueble ya registrado via Fotocasa el 2026-12-17 (mismos precio/m2/hab/planta) republicado en Habitaclia. No reportado como valido en ejecucion 2026-12-18."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-maria-auxiliadora/rontegui-pormetxeta/barakaldo/4a0cf36d-5e97-418e-9102-22ae19f4c16c/d",
+    "portal": "Habitaclia (EN)",
+    "zona": "Calle Maria Auxiliadora, Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-18",
+    "nota": "Cumple precio/habitaciones/balcon (249.000e, 75m2, 3hab -3a usada como salon-, 1bano, 3a planta, ascensor si cota cero, ano 1965, balcon) pero metro solo mencionado de forma generica -sin nombre de estacion ni distancia- y SIN fecha de publicacion verificable. No reportado como valido en ejecucion 2026-12-18."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/sagasti-kalea/cruces/barakaldo/67860a1f-e4d2-4558-88ae-4d3dcadf4928/d",
+    "portal": "Habitaclia (EN)",
+    "zona": "Sagasti Kalea, Cruces, Barakaldo",
+    "first_seen": "2026-12-18",
+    "nota": "Candidato mas solido del lote de hoy: 285.000e, 75m2, 3hab/1bano, 4a planta, ascensor si, balcon acristalado, estacion de metro Cruces mencionada como \"a escasos metros\" (sin distancia exacta en minutos). SIN fecha de publicacion/actualizacion verificable (Habitaclia no la expone) -unico criterio pendiente de confirmar-. No reportado como valido en ejecucion 2026-12-18; revisar manualmente si se relaja la exigencia de fecha o si reaparece con fecha confirmada."
   }
 ]
