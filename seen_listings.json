@@ -8827,5 +8827,26 @@
     "portal": "Fotocasa",
     "zona": "Lasesarre, Barakaldo",
     "first_seen": "2026-12-19"
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/heating-lift-furnished/191693464/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-20",
+    "nota": "Cumple TODOS los criterios: 260.000e, 80m2, 3 hab, 1 bano, 1a planta, ascensor si (a cota cero), balcon (terraza no mencionada), antiguedad 50-70 anios (ano exacto no indicado), a 2 min andando del metro, tipo piso, publicado ayer (dentro de ventana 24-48h). Reportado como candidato valido en email del 2026-12-20. ANOMALIA senalada: certificado energetico G con emisiones de 999 kg CO2/m2/anio, valor inusualmente alto (posible error o placeholder del portal; revisar certificado real antes de confiar en el dato)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/lift-patio-furnished-television/191697241/d",
+    "portal": "Fotocasa",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-20",
+    "nota": "NO cumple: 250.000e, solo 2 habitaciones (minimo exigido 3). Se registra para no reevaluarlo."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/barakaldo/heating-lift/191686172/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo (Calle Juan de Garay)",
+    "first_seen": "2026-12-20",
+    "nota": "NO cumple: 205.000e, solo 2 habitaciones (minimo exigido 3), sin balcon/terraza mencionado. Se registra para no reevaluarlo."
   }
 ]
