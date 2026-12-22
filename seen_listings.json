@@ -8925,5 +8925,75 @@
     "zona": "San Ignacio-Elorrieta, Bilbao",
     "first_seen": "2026-12-21",
     "nota": "Mismo inmueble que 191470898 (Antonio Guezala Margolariaren Kalea, 260.000e, fuera de ventana 24-48h). Se registra para no reevaluarlo."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-terraza-ascensor-no-amueblado/191710828/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 215.000e, 61m2, 2 hab, 1 bano, terraza, publicado hace 9h. Solo 2 habitaciones (minimo 3 requerido)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-trastero-ascensor-amueblado/191710172/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 365.000e, 85m2, 3 hab, 2 banos, sin balcon/terraza indicado, publicado hace 10h. Sobre presupuesto (365.000e > 300.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor-amueblado/191710093/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 278.000e, 3 hab, 1 bano, sin balcon/terraza indicado, publicado hace 11h. No cumple requisito de balcon/terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191709945/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 340.000e, 73m2, 3 hab, 2 banos, sin balcon/terraza indicado, publicado hace 11h. Sobre presupuesto y sin balcon/terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/cruces/191704977/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo (Cruces)",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 135.000e, 40m2, 2 hab, sin balcon/terraza indicado, publicado hace 22h. Solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/ascensor-patio-amueblado-television/191697241/d",
+    "portal": "Fotocasa",
+    "zona": "Barakaldo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 250.000e, 70m2, 2 hab, 1 bano, balcon, publicado hace 2 dias. Solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/trastero-ascensor-amueblado/191709341/d",
+    "portal": "Fotocasa",
+    "zona": "Deusto/Arangoiti, Bilbao",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 229.000e, 76m2, 3 hab, 1 bano, 5a planta, ascensor si, balcon/terraza NO indicado (solo trastero bajo cubierta), publicado hace 12h. No cumple requisito de balcon/terraza confirmado."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza-ascensor/191709156/d",
+    "portal": "Fotocasa",
+    "zona": "Deusto/Ibarrekolanda, Bilbao",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 385.000e, 98m2, 3 hab, 2 banos, 4a planta, balcon y terraza si, publicado hace 12h. Sobre presupuesto (385.000e > 300.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/ascensor/191706993/d",
+    "portal": "Fotocasa",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 269.000e, 78m2, 2 hab, 1 bano, 4a planta, ascensor a cota cero, balcon/terraza no indicado (trastero), publicado hace 17h. Solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-parking-trastero-ascensor/191705167/d",
+    "portal": "Fotocasa",
+    "zona": "Algorta/Sarrikobaso, Getxo",
+    "first_seen": "2026-12-22",
+    "nota": "Descartado: 430.000e, 90m2, 2 hab, 2 banos, 1a planta, ascensor si, balcon/terraza no indicado, publicado hace 21h. Sobre presupuesto y solo 2 habitaciones."
   }
 ]
