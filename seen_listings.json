@@ -8995,5 +8995,82 @@
     "zona": "Algorta/Sarrikobaso, Getxo",
     "first_seen": "2026-12-22",
     "nota": "Descartado: 430.000e, 90m2, 2 hab, 2 banos, 1a planta, ascensor si, balcon/terraza no indicado, publicado hace 21h. Sobre presupuesto y solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.habitaclia.com/comprar/planta-intermedia/seber-altube-kalea/deusto/bilbao/061b31b9-4dcb-41ae-a9db-9afe01897606/d",
+    "portal": "Habitaclia",
+    "zona": "Deusto / San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-23",
+    "nota": "Cumple precio/hab/balcon (298.000e, 82m2, 3 hab, 1 bano, 1a planta sin ascensor, construido 1950, balcon de esquina confirmado), pero actualizado 'hace 4 dias' (fuera de ventana 24-48h) y distancia a metro no verificable. NO reportado como valido. Tambien aparece como https://www.habitaclia.com/comprar-piso-luz_espacio_y_muchas_posibilidades_exterior_con_balcon_san_ignacio_elorrieta-bilbao-i39017000000439.htm"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-ascensor/191717210/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-23",
+    "nota": "229.900e, 63m2, 3 hab, 1 bano, 2a planta, SIN balcon/terraza confirmado (requisito obligatorio no cumplido). Publicado hace 12h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-ascensor/191715730/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-23",
+    "nota": "Mismo inmueble que erandio-191717210 y erandio-191670758 (229.900e, 63m2, 3hab/1bano, 2a planta), republicado con ID distinto 'hace 16h'. Sin balcon/terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/calefaccion-trastero-ascensor/191706993/d",
+    "portal": "Fotocasa",
+    "zona": "Leioa",
+    "first_seen": "2026-12-23",
+    "nota": "269.000e, 78m2, SOLO 2 habitaciones (minimo 3 requerido). Publicado 'ayer'."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/lutxana-llano/191717089/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-23",
+    "nota": "199.900e, 80m2, 3hab/1bano, 2a planta sin ascensor. Motivo de descarte: 'alquilado con inquilinos' (ocupado, no se puede tomar posesion), sin balcon/terraza mencionado."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191716234/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-23",
+    "nota": "285.000e, 82m2, 3hab/1bano, 6a planta, ascensor si, balcon si. Direccion exacta no disponible y distancia a metro no verificable (no se confirma cercania a Ansio ni otra parada). Agencia La Casa Agency - Estudio Sani 2020, ref LCBI46432."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191715453/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-23",
+    "nota": "Mismo inmueble que barakaldo-191716234 (ref LCBI46432, misma agencia), republicado con ID distinto. Mismo motivo de descarte (metro no verificable)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191714686/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-23",
+    "nota": "Tercera republicacion del mismo inmueble que barakaldo-191716234/191715453 (ref LCBI46432). Mismo motivo de descarte."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191715599/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces (calle La Paz), Barakaldo",
+    "first_seen": "2026-12-23",
+    "nota": "245.000e, 75m2, 3hab/1bano, planta alta (~11a, datos contradictorios), ascensor si, balcon si ('vistas despejadas'), a reformar. No se pudo confirmar con certeza la distancia a pie hasta metro Gurutzeta/Cruces (sin numero de calle exacto). Candidato fronterizo no verificado."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/trastero-no-amueblado/191392801/d",
+    "portal": "Fotocasa",
+    "zona": "Romo / Santa Maria, Getxo",
+    "first_seen": "2026-12-23",
+    "nota": "295.400e, 70m2, 3hab/1bano, bajo, sin ascensor. Publicado hace 39 dias (fuera de ventana 24-48h), sin balcon/terraza confirmado, necesita reforma integral."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-parking-ascensor/191717750/d",
+    "portal": "Fotocasa",
+    "zona": "Villa de Plentzia / Las Arenas, Getxo",
+    "first_seen": "2026-12-23",
+    "nota": "334.900e, 57m2, SOLO 2 habitaciones. Sobre presupuesto (300.000e) y por debajo del minimo de habitaciones. Publicado hace 12h."
   }
 ]
