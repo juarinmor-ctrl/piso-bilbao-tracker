@@ -9072,5 +9072,145 @@
     "zona": "Villa de Plentzia / Las Arenas, Getxo",
     "first_seen": "2026-12-23",
     "nota": "334.900e, 57m2, SOLO 2 habitaciones. Sobre presupuesto (300.000e) y por debajo del minimo de habitaciones. Publicado hace 12h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-terraza-trastero-ascensor/191660182/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 485.000e sobre presupuesto (90m2, 3 hab, 2 banos, terraza si); publicado hace 8 dias, fuera de ventana 24-48h."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy-flat-in-bilbao-i58623000000033.htm",
+    "portal": "Habitaclia",
+    "zona": "Ibarrekolanda/Sarriko, Bilbao",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 356.000e sobre presupuesto (92m2, 3 hab, 1 bano, ascensor si, balcon si); fecha de publicacion/actualizacion no verificable."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/miribilla/191225849/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 402.039e sobre presupuesto (122m2, 3 hab, 2 banos); publicado hace 57 dias; ademas vivienda ocupada, se vende sin posesion."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/bilbao/heating-terrace-lift/191571262/d",
+    "portal": "Fotocasa",
+    "zona": "Ibarrekolanda, Bilbao",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 331.616e ligeramente sobre presupuesto (76m2, 3 hab, terraza si); publicado hace 20 dias, fuera de ventana 24-48h."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy-flat-in-leioa-i30010000001355.htm",
+    "portal": "Habitaclia",
+    "zona": "Leioa (Txorierri-Ondiz-Udondo)",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 325.000e sobre presupuesto (91m2, 3 hab, 2 banos, bajo, sin ascensor); no menciona balcon/terraza; figura alquilado y necesita reforma; fecha no verificable."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/calefaccion-parking-terraza-ascensor-no-amueblado/191677995/d",
+    "portal": "Fotocasa",
+    "zona": "Leioa",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 318.000e sobre presupuesto, solo 2 habitaciones (minimo 3); publicado hace 6 dias, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/calefaccion-parking-terraza-ascensor-amueblado/191678541/d",
+    "portal": "Fotocasa",
+    "zona": "Leioa",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 336.000e sobre presupuesto, solo 2 habitaciones; version amueblada del mismo piso/edificio que 191677995; publicado hace 6 dias."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/191720368",
+    "portal": "Fotocasa",
+    "zona": "Neguri, Getxo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 850.000e, muy por encima de presupuesto."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/191717750",
+    "portal": "Fotocasa",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 334.900e sobre presupuesto y solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/191722219",
+    "portal": "Fotocasa",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 650.000e sobre presupuesto; posible duplicado de 191722091 (misma vivienda, otra agencia)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/191722091",
+    "portal": "Fotocasa",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 650.000e sobre presupuesto; posible duplicado de 191722219."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/191726299",
+    "portal": "Fotocasa",
+    "zona": "Santa Maria de Getxo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 275.000e pero solo 2 habitaciones; sin terraza explicita."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191722069/d",
+    "portal": "Fotocasa",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 322.853e sobre presupuesto (VPL, 3 hab, 2 banos); solo tendedero, sin balcon/terraza explicita. Publicado hace 17h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191724086/d",
+    "portal": "Fotocasa",
+    "zona": "Centro (Autonomia Kalea), Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 295.000e, 3 hab, 1 bano, pero sin balcon/terraza mencionado; ascensor aun en instalacion (no operativo)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191722307/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 185.000e, 3 hab, pero sin balcon/terraza explicito (solo mirador)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191713099/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 430.000e muy por encima de presupuesto; terraza dudosa (solo etiqueta, no en descripcion)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191720709/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia (c/ Orbidea), Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 285.000e, 3 hab, 1 bano, pero sin balcon/terraza mencionado."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191720340/d",
+    "portal": "Fotocasa",
+    "zona": "Cruces (Zurbaran), Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 135.000e pero solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/rontegui-pormetxeta/barakaldo/2979f573-3678-4a97-9b91-aa50b47deee1/d",
+    "portal": "Habitaclia",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "NO cumple: 330.000e sobre presupuesto y solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/191452828/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia, Barakaldo",
+    "first_seen": "2026-12-24",
+    "nota": "Cumpliria precio/hab/banos/terraza (260.000e, 3 hab, 1 bano, con terraza) pero publicado hace 33 dias, fuera de ventana 24-48h."
   }
 ]
