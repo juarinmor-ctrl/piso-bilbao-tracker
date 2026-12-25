@@ -9212,5 +9212,796 @@
     "zona": "Arteagabeitia, Barakaldo",
     "first_seen": "2026-12-24",
     "nota": "Cumpliria precio/hab/banos/terraza (260.000e, 3 hab, 1 bano, con terraza) pero publicado hace 33 dias, fuera de ventana 24-48h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191728810/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "VALIDO - reportado 2026-12-25: 285.000e, 82m2, 3hab/1bano, planta 6, ascensor si, balcon si, publicado hace 17h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20516272/191292467",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto y solo 1 habitacion (340.000e, 66m2, 1hab)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/191232221",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (610.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/terraza/178177817/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto y solo 1 habitacion (340.000e, 1hab)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/terraza/187067973/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (568.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/190218845",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto y solo 2 habitaciones (490.000e, 2hab)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-terraza-ascensor-amueblado-television/191481696/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (947.000e, atico)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-terraza-ascensor-amueblado/191439526/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (570.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza-ascensor/190966673/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (490.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-jardin-zona-comunitaria-no-amueblado/190871685/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 1 habitacion (219.900e, 1hab)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-terraza-ascensor/190907549/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (695.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-terraza-ascensor-no-amueblado/189738103/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (619.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-terraza-ascensor-amueblado/189076878/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (540.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/parking-jardin-terraza-trastero-amueblado/187038988/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto, parece chalet/casa de campo, no piso (399.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/190218869",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (560.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/191232147",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (550.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/191232176",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (590.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/obra-nueva/bilbao/20702024/191232211",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto - La Ribera, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (570.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-ascensor-no-amueblado/190059217/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto y fuera de ventana 24-48h (377.000e, 99m2, 3hab/1bano)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/no-amueblado/190840561/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (407.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/trastero-ascensor-amueblado/189311545/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (435.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/parking-trastero-ascensor-amueblado/187721663/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (369.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-parking-trastero-ascensor-amueblado/189623893/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla, Bilbao",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (429.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-terrace/188093646/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e), duplex 5hab, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-garden-terrace-communal-area-lift-not-furnished/189225264/d",
+    "portal": "Fotocasa",
+    "zona": "Aldekoena-Artatzagana-Sarriena, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (530.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-box-room-not-furnished/189128968/d",
+    "portal": "Fotocasa",
+    "zona": "Txorierri-Ondiz-Udondo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (325.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-garden-terrace-box-room-patio-furnished/190663855/d",
+    "portal": "Fotocasa",
+    "zona": "Negurigane-Peruri, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (1.480.000e, 14hab, multi-unidad)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/terrace-box-room-lift-patio-furnished/191319682/d",
+    "portal": "Fotocasa",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (589.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-terrace-box-room-not-furnished/186160976/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-box-room-lift/191349990/d",
+    "portal": "Fotocasa",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (519.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/air-conditioning-parking-garden-box-room-lift-patio-swimming-pool-furnished/189044681/d",
+    "portal": "Fotocasa",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (890.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-terrace-communal-area-lift-furnished/186908076/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-box-room-lift-furnished/190696450/d",
+    "portal": "Fotocasa",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (530.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-terrace/191174852/d",
+    "portal": "Fotocasa",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (349.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-terrace-lift/190188545/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (590.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-parking-terrace-communal-area-not-furnished/162735999/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/parking-garden-terrace/190630151/d",
+    "portal": "Fotocasa",
+    "zona": "Negurigane-Peruri, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (1.750.000e), casa no piso."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/box-room-lift-furnished/190380927/d",
+    "portal": "Fotocasa",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (360.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/heating-garden-lift/182373762/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/erandio/191030402/d",
+    "portal": "Fotocasa",
+    "zona": "Fundacion Jado, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (80 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-parking-garden-terrace-box-room-furnished/191168567/d",
+    "portal": "Fotocasa",
+    "zona": "Fano Auzoa, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: chalet unifamiliar, no piso; sobre presupuesto (750.000e); fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/not-furnished/188965911/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (>3 meses)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift-furnished/191580289/d",
+    "portal": "Fotocasa",
+    "zona": "Txapela Kalea 1, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-parking-terrace-box-room-lift-not-furnished/190418351/d",
+    "portal": "Fotocasa",
+    "zona": "Mezo Kalea 24, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-terrace-box-room-communal-area-furnished/191392360/d",
+    "portal": "Fotocasa",
+    "zona": "Ibanez de Betolaza Goikoa Auzoa 1, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (41 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/box-room-lift-furnished/191085644/d",
+    "portal": "Fotocasa",
+    "zona": "Altzagako Ibarra Kalea 6, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (73 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/lift-patio-not-furnished/190916222/d",
+    "portal": "Fotocasa",
+    "zona": "Obieta Kalea 1, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (550.000e), fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-terrace-lift-furnished/190343447/d",
+    "portal": "Fotocasa",
+    "zona": "Calle San Lorenzo, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (>3 meses)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/191303289/d",
+    "portal": "Fotocasa",
+    "zona": "Consulado de Bilbao Kalea, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (50 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/190974873/d",
+    "portal": "Fotocasa",
+    "zona": "Mezo Kalea, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/lift/191155997/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/erandio/190651069/d",
+    "portal": "Fotocasa",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones, fuera de ventana."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/191382535/d",
+    "portal": "Fotocasa",
+    "zona": "Consulado de Bilbao Kalea, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (42 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/191149696/d",
+    "portal": "Fotocasa",
+    "zona": "Astrabudua, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (66 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/lift/190057755/d",
+    "portal": "Fotocasa",
+    "zona": "Calle Tartanga 8, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (>3 meses)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/191123966/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (69 dias)."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/heating-lift/191124598/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (69 dias)."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/bfd77df2-1cbe-44f1-9d99-070050272279/d",
+    "portal": "Habitaclia",
+    "zona": "San Agustin Plaza, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/6a304daa-e11b-425d-b378-970c59bde9a6/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/1c685a26-18e2-4ac1-9cac-d638b3a62c25/d",
+    "portal": "Habitaclia",
+    "zona": "San Agustin Plaza, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/c98bef0b-a4ba-432f-9076-18affda1682d/d",
+    "portal": "Habitaclia",
+    "zona": "Ibarra Kalea, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/2725123f-c8f2-4174-a047-72a43cc2f4bd/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/f85f69bf-49ab-4497-a043-359f39332863/d",
+    "portal": "Habitaclia",
+    "zona": "Ibarra Kalea 8, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/mid-floor-flat/erandio/0ab859fe-3a57-4300-b030-d8ad3c03c9d0/d",
+    "portal": "Habitaclia",
+    "zona": "Anton Fernandez Kalea 10, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado, fecha no verificable (300.000e, en el limite exacto del presupuesto)."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/detached-home/erandio/a90ba274-455c-4981-86ef-04c2c1d5f34d/d",
+    "portal": "Habitaclia",
+    "zona": "Fano Auzoa, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: chalet/casa unifamiliar, no piso; sobre presupuesto (750.000e)."
+  },
+  {
+    "url": "https://www.habitaclia.com/buy/penthouse/erandio/61c5ab98-9a9e-4948-9d9a-6c9784f37ce5/d",
+    "portal": "Habitaclia",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42126611",
+    "portal": "Trovimap",
+    "zona": "Erandio",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana (actualizado hace 3 dias). Anomalia: precio muy bajo (140.000e) para casa rustica de piedra de 1920 'para reformar', descripcion ambigua sobre si es piso o vivienda unifamiliar dividida."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/489393-42115633",
+    "portal": "Trovimap",
+    "zona": "Pinueta, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (340.000e)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42037013",
+    "portal": "Trovimap",
+    "zona": "Lekueder, Leioa",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (399.000e)."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/475016-42082692",
+    "portal": "Trovimap",
+    "zona": "Las Arenas-Romo (etiquetado Leioa, probablemente Getxo)",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (345.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-trastero-ascensor/191728882/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (335.000e)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/ascensor-no-amueblado/191728544/d",
+    "portal": "Fotocasa",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (185.000e, 2hab/1bano)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/romo/191724687/d",
+    "portal": "Fotocasa",
+    "zona": "Romo, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: casa adosada, no piso; sobre presupuesto (425.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/new-construction/altos-hornos-de-vizcaya-hiribidea-15/lasesarre/barakaldo/81cf26c4-393b-4194-bc20-f8bd0e679a11/d",
+    "portal": "Habitaclia",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (428.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/new-construction/altos-hornos-de-vizcaya-hiribidea-8/rontegui-pormetxeta/barakaldo/2a512de0-c9ef-4a76-af27-e01a3304042a/d",
+    "portal": "Habitaclia",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (324.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lutxana-llano/barakaldo/05be01f4-013d-458a-ae1d-ae100e782e0d/d",
+    "portal": "Habitaclia",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (322.853e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/arteagabeitia-retuerto-kareaga/barakaldo/17ed49c1-906b-48eb-86a0-bc819d642987/d",
+    "portal": "Habitaclia",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado (189.000e, 3hab/1bano)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lutxana-llano/barakaldo/12af0a19-f412-4dc0-933b-4e0cae123007/d",
+    "portal": "Habitaclia",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto y solo 2 habitaciones (305.000e, 2hab/1bano)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/bagatza-san-vicente/barakaldo/0f1d4fa5-7415-4807-9e97-f08c8002c234/d",
+    "portal": "Habitaclia",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (485.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/centro/barakaldo/490bded3-ae01-438f-8ce4-817884e04cad/d",
+    "portal": "Habitaclia",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado (289.000e, 3hab/1bano)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/new-construction/altos-hornos-de-vizcaya-hiribidea-15/lasesarre/barakaldo/b60554f2-dfa2-4353-8d2f-2f8bd27bf1d7/d",
+    "portal": "Habitaclia",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (538.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/cruces/barakaldo/89cad05b-bd44-40bd-9e8a-3abd6e7df47c/d",
+    "portal": "Habitaclia",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (235.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lutxana-llano/barakaldo/b9799c90-b9f2-4054-8449-993ba51225fc/d",
+    "portal": "Habitaclia",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana 24-48h (fecha no verificable; por lo demas cumpliria: 260.000e, 3hab/1bano, balcon si)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/rontegui-pormetxeta/barakaldo/aa170bf7-34fa-4814-861f-056bc5306bf4/d",
+    "portal": "Habitaclia",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado (185.000e, 3hab/1bano)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/cruces/barakaldo/b4ea0c92-9ccb-4c3b-8240-fad4b23f50ab/d",
+    "portal": "Habitaclia",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (215.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/arteagabeitia-retuerto-kareaga/barakaldo/5e1f39a8-a8c6-4d70-9874-b740fa3095f2/d",
+    "portal": "Habitaclia",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (290.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-autonomia/centro/barakaldo/ebc3ed09-5046-4bac-82a7-ef2b5009df83/d",
+    "portal": "Habitaclia",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: fuera de ventana 24-48h (fecha no verificable; por lo demas cumpliria: 208.000e, 3hab/1bano, terraza si)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lasesarre/barakaldo/9035fb2e-954c-46f9-8634-563d12cb8fd9/d",
+    "portal": "Habitaclia",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (205.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/cruces/barakaldo/ce3c9245-1fb7-4a8e-a3ec-b76d1d2a152f/d",
+    "portal": "Habitaclia",
+    "zona": "Cruces, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sin balcon/terraza confirmado (205.000e, 3hab/1bano)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/bagatza-san-vicente/barakaldo/2712f717-9c4e-490b-b18e-8e49ddba70d8/d",
+    "portal": "Habitaclia",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (250.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/arteagabeitia-retuerto-kareaga/barakaldo/b86822e1-170c-4a62-8fad-7e3af1b2a61a/d",
+    "portal": "Habitaclia",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 2 habitaciones (290.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/apartment/lutxana-llano/barakaldo/8bf1d213-12ab-4f36-a4d9-9bde261df0d2/d",
+    "portal": "Habitaclia",
+    "zona": "Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 1 habitacion (135.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/penthouse/las-arenas/getxo/3198902a-a140-4861-8720-518a266aa6a0/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (400.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/nervion-kalea-14/algorta/getxo/0935cc7e-01f5-4540-bda1-5e125a8d5cfc/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (350.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/penthouse/amaia-kalea-16/las-arenas/getxo/3b2e66d4-e4a7-4e92-bf2f-33dfe7a627fc/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (456.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-de-bidebarri/algorta/getxo/20ac656c-eb7f-4147-b787-99be91ecec8b/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (430.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/las-arenas/getxo/88eee4d2-ed63-4e45-8b39-05966ad830bf/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (707.750e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/las-arenas/getxo/d6fb870d-02d8-47d1-bc22-a8a645610467/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (399.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/las-arenas/getxo/525c56ea-de10-42cd-b72d-af3c27436b1b/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (790.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-urquijo-urkijo/las-arenas/getxo/3bc6d08f-b0db-44b3-9fff-51b5e4afb7db/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (700.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-novia-salcedo/las-arenas/getxo/9cd9f6f2-5eac-473f-b8dd-186c0fa77508/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (750.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-de-sarrikobaso/algorta/getxo/405c8897-6d21-435b-a29a-0c9ca694d510/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (390.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/las-arenas/getxo/8b5912b7-2f4c-4214-8b2b-707fa5af113c/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (348.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/neguri/getxo/0fba62be-e3d6-42b9-b70d-7cbade8b2833/d",
+    "portal": "Habitaclia",
+    "zona": "Neguri, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (875.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/las-arenas/getxo/711c7761-09c9-4604-a5a7-c138200ca474/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: solo 1 habitacion (170.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/abasota-kalea/algorta/getxo/2f56cc0e-1147-44a9-a00d-619e500b9aa8/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (775.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/bostgarrena-kalea-20/santa-maria-de-getxo/getxo/c7eadca3-3e54-4cdb-a920-abcca3665c61/d",
+    "portal": "Habitaclia",
+    "zona": "Santa Maria de Getxo, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (850.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-alangobarri-kalea/algorta/getxo/47960a14-88a3-4cd7-a31b-211c680f2e97/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (559.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/zugatzarte-etorbidea/las-arenas/getxo/43eea471-5422-4e3a-a22e-d34a1212dec9/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (1.790.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/neguri/getxo/9abd19b4-68e7-4e0f-8780-c857a87ee14a/d",
+    "portal": "Habitaclia",
+    "zona": "Neguri, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (990.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/penthouse/ondategi-kalea/las-arenas/getxo/09fe8b15-f141-4034-b619-4d98878139be/d",
+    "portal": "Habitaclia",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (1.600.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artibai-kalea/algorta/getxo/01675757-36c0-4c0a-91ad-9c28e44e2ab4/d",
+    "portal": "Habitaclia",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (725.000e)."
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-los-fueros/neguri/getxo/f03f1804-b5f6-4e19-8c21-bc5de0cb7d7e/d",
+    "portal": "Habitaclia",
+    "zona": "Neguri, Getxo",
+    "first_seen": "2026-12-25",
+    "nota": "NO cumple: sobre presupuesto (1.250.000e)."
   }
 ]
