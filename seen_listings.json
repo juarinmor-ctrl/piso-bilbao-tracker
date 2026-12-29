@@ -10286,5 +10286,395 @@
     "portal": "Ablainmo",
     "zona": "Centro, Barakaldo",
     "first_seen": "2026-12-27"
+  },
+  {
+    "url": "https://english.habitaclia.com/i29466000002496.htm",
+    "portal": "Habitaclia",
+    "zona": "Santutxu, Bilbao",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy-flat-in-bilbao-i44504000000374.htm",
+    "portal": "Habitaclia",
+    "zona": "Zabala, Bilbao",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/parking-terraza-trastero-ascensor/191744796/d",
+    "portal": "Fotocasa",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-jardin-terraza-trastero-zona-comunitaria-ascensor-piscina/191744777/d",
+    "portal": "Fotocasa",
+    "zona": "Lasesarre, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-terraza-ascensor/191743182/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-trastero-ascensor/191741750/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/ascensor-amueblado/191738793/d",
+    "portal": "Fotocasa",
+    "zona": "Bagatza-San Vicente, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/454054-42146942",
+    "portal": "Trovimap",
+    "zona": "Ruben Dario, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/507453-42039031",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/507453-42017110",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42142337",
+    "portal": "Trovimap",
+    "zona": "Santa Maria, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42141135",
+    "portal": "Trovimap",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42135002",
+    "portal": "Trovimap",
+    "zona": "Arrigunaga, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42129674",
+    "portal": "Trovimap",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42129403",
+    "portal": "Trovimap",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42129807",
+    "portal": "Trovimap",
+    "zona": "Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-42109160",
+    "portal": "Trovimap",
+    "zona": "Algorta, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/483919-40479882",
+    "portal": "Trovimap",
+    "zona": "Neguri-Algorta, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/483919-41309076",
+    "portal": "Trovimap",
+    "zona": "Lañomendi, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-40952194",
+    "portal": "Trovimap",
+    "zona": "Las Arenas centro, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/515561-35908013",
+    "portal": "Trovimap",
+    "zona": "Usategi, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/528787-41706204",
+    "portal": "Trovimap",
+    "zona": "Los Chopos-Neguri, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/528787-41914716",
+    "portal": "Trovimap",
+    "zona": "Usategui-Trinitarios, Getxo",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-parking-terraza-trastero-ascensor-no-amueblado/190417772/d",
+    "portal": "Fotocasa",
+    "zona": "Astrabudua, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/no-amueblado/189513297/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artatza-pinueta-pinosolo/leioa/7f9c8d6b-a44b-4109-a5e5-5df5829e8261/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/langileria-kalea/lamiako-txopoeta/leioa/7e1670eb-506b-46dc-978a-239a83e4a678/d",
+    "portal": "Habitaclia",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/artatza-pinueta-pinosolo/leioa/a08520df-df2d-4e47-8f22-c1ae5f099fa9/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/gobelaurre-kalea-4/artatza-pinueta-pinosolo/leioa/7d580700-0bbe-44f7-98bf-91b6059a1976/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/txikia-etorbidea/artatza-pinueta-pinosolo/leioa/aea0a243-5290-4368-a5f0-23ad8ff0399d/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lekueder/artatza-pinueta-pinosolo/leioa/65a4b8a5-94e7-4c8b-b2d5-0162390fe8af/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/xaho-plaza/artatza-pinueta-pinosolo/leioa/9d174939-47dd-46f7-a88f-2aaa3ba959ae/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/ground-floor/aldekoena-auzoa/aldekoena-artatzagana-sarriena/leioa/1da82a05-506e-4234-88fd-827ace24f9a4/d",
+    "portal": "Habitaclia",
+    "zona": "Aldekoena-Artatzagana-Sarriena, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/penthouse/avenida-sabino-arana/txorierri-ondiz-udondo/leioa/87f531f7-bef6-4f20-a6ef-928958154bb4/d",
+    "portal": "Habitaclia",
+    "zona": "Txorierri-Ondiz-Udondo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/basanese-kalea/negurigane-peruri/leioa/312d7b6a-e721-44d6-8b86-8c8f894a69e9/d",
+    "portal": "Habitaclia",
+    "zona": "Negurigane-Peruri, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/centro-urbano-hirigunea/leioa/aa943351-4f84-4a08-8318-177d115efb83/d",
+    "portal": "Habitaclia",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/maximo-agirre-kalea/lamiako-txopoeta/leioa/8f93501b-3bb4-4f41-829e-0342e2a86d10/d",
+    "portal": "Habitaclia",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/avenida-basarte/artatza-pinueta-pinosolo/leioa/0b5b1fa9-5999-444b-a28a-e11da92c7b79/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artatza-pinueta-pinosolo/leioa/bee1e407-5b0a-466e-b18a-a3c42e574ca3/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/centro-urbano-hirigunea/leioa/a99476dd-8d43-455e-8f37-26a09d83abf3/d",
+    "portal": "Habitaclia",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artatza-pinueta-pinosolo/leioa/e947faa7-b92c-4c31-aec3-6aaf9f8cbf12/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/centro-urbano-hirigunea/leioa/da1a6963-a0df-4bce-aedf-8c33dd927a75/d",
+    "portal": "Habitaclia",
+    "zona": "Centro Urbano-Hirigunea, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lamiako-txopoeta/leioa/a8b38031-3940-48d2-bb67-46f13d4dcbba/d",
+    "portal": "Habitaclia",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/travesia-de-iparragirre/txorierri-ondiz-udondo/leioa/2a90fe35-77e9-4104-8553-e17bb4fad029/d",
+    "portal": "Habitaclia",
+    "zona": "Txorierri-Ondiz-Udondo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/artatza-pinueta-pinosolo/leioa/9edaa966-fe89-49d1-9103-8b57235f7290/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/avenida-basarte/artatza-pinueta-pinosolo/leioa/9ec21e37-2c28-4a09-9e83-79582283dc49/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/paseo-landabarri/artatza-pinueta-pinosolo/leioa/784da35c-862d-4be2-8141-2e477a3e17db/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/duplex-apartment/artatza-pinueta-pinosolo/leioa/d2fb474a-4eb3-49d3-b2ef-0af9feab2626/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/calle-calle-langileria/lamiako-txopoeta/leioa/d52dcfe9-f098-4acd-80ec-c30b45347fb8/d",
+    "portal": "Habitaclia",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/lamiako-txopoeta/leioa/889bd6c4-31c1-4aa3-b09a-264b370f3098/d",
+    "portal": "Habitaclia",
+    "zona": "Lamiako-Txopoeta, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/gobelaurre-kalea/artatza-pinueta-pinosolo/leioa/65426e71-1516-49f1-85c1-1b2bb4f82303/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artazagane-auzoa/aldekoena-artatzagana-sarriena/leioa/2ebf831b-a8dd-4b70-8cf8-75a4486af8e3/d",
+    "portal": "Habitaclia",
+    "zona": "Aldekoena-Artatzagana-Sarriena, Leioa",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/0b5d4230-55e7-4b2f-a03a-d7d3b5902e47/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/35d88bff-570e-4193-9eec-c16a21c58450/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/44b1637b-4731-4221-ac98-0063651026e7/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/57586253-1732-4517-a388-25afcf06dc0c/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/1017cd35-6164-4298-8356-86837d14f86d/d",
+    "portal": "Habitaclia",
+    "zona": "Consulado de Bilbao, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/501a0dd4-dc96-41eb-aebb-19f4d3c19797/d",
+    "portal": "Habitaclia",
+    "zona": "Consulado de Bilbao, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/b753468f-8fe0-4968-b3a7-9c983c371251/d",
+    "portal": "Habitaclia",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/4d01d2c8-db9a-4d46-9837-1342bbd006e7/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/b7830017-4424-43a2-95d2-3ed17d148456/d",
+    "portal": "Habitaclia",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/b12f4337-eb5f-4358-b2a4-a0b21e83a140/d",
+    "portal": "Habitaclia",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/6407c834-47ad-44ac-b114-22c08721d437/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/6f76e49e-c6c7-40f7-a2da-d84787c8abae/d",
+    "portal": "Habitaclia",
+    "zona": "Mezo, Erandio",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/73eb9217-0766-4367-9cf2-8b628f62fdbc/d",
+    "portal": "Habitaclia",
+    "zona": "Trabudu-Astrabudua, Erandio",
+    "first_seen": "2026-12-29"
   }
 ]
