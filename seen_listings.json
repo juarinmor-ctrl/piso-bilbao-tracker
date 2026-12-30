@@ -10676,5 +10676,89 @@
     "portal": "Habitaclia",
     "zona": "Trabudu-Astrabudua, Erandio",
     "first_seen": "2026-12-29"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/parking-ascensor/191747954/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: 380.000e (sobre presupuesto), 90m2, 3 hab, 2 banos, sin balcon/terraza indicado. Publicado hace ~20h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/parking-trastero-ascensor/191743256/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-30",
+    "nota": "Mismo inmueble que 191747954/d (duplicado de agencia), 5a planta. NO cumple: sobre presupuesto, sin balcon/terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-trastero-ascensor-amueblado/191745749/d",
+    "portal": "Fotocasa",
+    "zona": "San Pedro de Deusto, Bilbao",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: 319.900e (ligeramente sobre presupuesto), 78m2, 3 hab, 1 bano, 6a planta, sin balcon/terraza indicado (solo trastero)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-terraza/191752985/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla Kalea, Bilbao la Vieja (NO es el barrio Miribilla objetivo)",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: calle homonima en Bilbao la Vieja, no el barrio Miribilla objetivo. 254.900-255.000e, 75m2, SOLO 2 habitaciones. Con terraza."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-terraza/191751913/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla Kalea, Bilbao la Vieja (NO es el barrio Miribilla objetivo)",
+    "first_seen": "2026-12-30",
+    "nota": "Duplicado del mismo cluster que 191752985/d. NO cumple: zona equivocada, solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-terraza/191751086/d",
+    "portal": "Fotocasa",
+    "zona": "Miribilla Kalea, Bilbao la Vieja (NO es el barrio Miribilla objetivo)",
+    "first_seen": "2026-12-30",
+    "nota": "Duplicado del mismo cluster que 191752985/d. NO cumple: zona equivocada, solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/191745808/d",
+    "portal": "Fotocasa",
+    "zona": "Iralabarri (Pablo Picasso), Bilbao",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: fuera de las zonas objetivo, 310.000e, solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/leioa/terrace-box-room-lift/191751940/d",
+    "portal": "Fotocasa",
+    "zona": "Artatza-Pinueta, Leioa",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: 320.000e (sobre presupuesto), 80m2, solo 2 habitaciones, 1 bano, con terraza. Publicado hace ~11h."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/erandio/190257849/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: cesion de remate de subasta judicial, sin posesion. No es compraventa normal."
+  },
+  {
+    "url": "https://www.fotocasa.es/en/buy/home/erandio/erandio/189206533/d",
+    "portal": "Fotocasa",
+    "zona": "Erandio",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: cesion de remate de subasta judicial, sin posesion. No es compraventa normal."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-no-amueblado/191749018/d",
+    "portal": "Fotocasa",
+    "zona": "Centro, Barakaldo",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: 255.000e, 88m2, 3 hab, 1 bano, 4a planta, sin balcon/terraza indicado, sin ascensor. Publicado hace ~18h. Anomalia: ficha contradictoria (etiqueta energetica G vs texto que menciona B; 'no amueblado' pero describe salon amueblado)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion/191747882/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-30",
+    "nota": "NO cumple: 222.900e+honorarios comprador, 78m2 (68m2 catastro), 3 hab, 1 bano, 4a planta exterior, sin balcon/terraza indicado, sin ascensor (solo 'posibilidad de estudiar instalacion futura'). Publicado hace ~20h."
   }
 ]
