@@ -10760,5 +10760,152 @@
     "zona": "Rontegui-Pormetxeta, Barakaldo",
     "first_seen": "2026-12-30",
     "nota": "NO cumple: 222.900e+honorarios comprador, 78m2 (68m2 catastro), 3 hab, 1 bano, 4a planta exterior, sin balcon/terraza indicado, sin ascensor (solo 'posibilidad de estudiar instalacion futura'). Publicado hace ~20h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191756360/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "VALIDO: 239.500e, 73m2 (63m2 utiles), 3 hab, 1 bano, 2a planta, ascensor si, balcon desde la sala, metro Barakaldo a 6-7 min andando, publicado hace 18h. Reportado en email 2026-12-31."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-trastero-ascensor-no-amueblado/191759140/d",
+    "portal": "Fotocasa",
+    "zona": "Las Arenas, Getxo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: 670.000e, supera el maximo de 300.000e."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-terraza-trastero-ascensor/191752893/d",
+    "portal": "Fotocasa",
+    "zona": "Algorta (Usategui), Getxo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: 799.000e, supera el maximo de 300.000e."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-ascensor/191760598/d",
+    "portal": "Fotocasa",
+    "zona": "Autonomia Kalea, Centro, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: no menciona terraza ni balcon."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-trastero-ascensor/191760037/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: 360.000e, supera el maximo de 300.000e."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-parking-terraza-ascensor/191759467/d",
+    "portal": "Fotocasa",
+    "zona": "Alameda Serralta, Lutxana-Llano, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones y 369.000e, supera el maximo."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/arteagabeitia-retuerto-kareaga/191754790/d",
+    "portal": "Fotocasa",
+    "zona": "Arteagabeitia-Retuerto-Kareaga, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion/191752039/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-terraza/191749521/d",
+    "portal": "Fotocasa",
+    "zona": "Larrea Kalea, Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones (si tiene terraza)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/calefaccion-trastero-ascensor/191748154/d",
+    "portal": "Fotocasa",
+    "zona": "Calle Castilla la Mancha 11, Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/barakaldo/terraza/191747950/d",
+    "portal": "Fotocasa",
+    "zona": "Rontegui-Pormetxeta, Barakaldo",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-ascensor/191759107/d",
+    "portal": "Fotocasa",
+    "zona": "Antonio Trueba Kalea, Erandio",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: no menciona balcon/terraza; duplicado exacto de 191754995 (misma ref agencia LCBI46345-1)."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/calefaccion-ascensor/191754995/d",
+    "portal": "Fotocasa",
+    "zona": "Antonio Trueba Kalea, Erandio",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: no menciona balcon/terraza; duplicado exacto de 191759107."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/amueblado/177671442/d",
+    "portal": "Fotocasa",
+    "zona": "Obieta Kalea 5, Erandio",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: publicado hace mas de 3 meses, no cumple ventana 24-48h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/erandio/erandio/161965355/d",
+    "portal": "Fotocasa",
+    "zona": "Calle Obieta, Erandio",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: publicado hace mas de 3 meses, no cumple ventana 24-48h."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/leioa/amueblado/162503978/d",
+    "portal": "Fotocasa",
+    "zona": "Calle Sakoneta, Centro Urbano, Leioa",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: publicado hace mas de 3 meses, no cumple ventana 24-48h."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42142438",
+    "portal": "Trovimap",
+    "zona": "Lekueder, Leioa",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: 399.000e, supera el maximo; vivienda ocupada sin posibilidad de visita."
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/475016-42154820",
+    "portal": "Trovimap",
+    "zona": "Romo, Leioa",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: casa adosada de dos plantas (no piso/apartamento); ademas 425.000e supera el maximo."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/parking-trastero-ascensor/191754993/d",
+    "portal": "Fotocasa",
+    "zona": "San Ignacio-Elorrieta, Bilbao",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: 380.000e, supera el maximo; posible duplicado de 191747954 (ya registrado), misma vivienda via otra franquicia de La Casa Agency."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/aire-acondicionado-calefaccion-terraza/191754834/d",
+    "portal": "Fotocasa",
+    "zona": "Bilbao la Vieja (etiquetado 'Miribilla' por Fotocasa, direccion 'Miribilla Kalea')",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: zona incorrecta (no es el barrio real de Miribilla) y solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/bilbao/calefaccion-ascensor/191758997/d",
+    "portal": "Fotocasa",
+    "zona": "Santutxu-Basarrate, Bilbao",
+    "first_seen": "2026-12-31",
+    "nota": "Descartado: zona incorrecta (no es ninguno de los 4 barrios objetivo) y solo 2 habitaciones."
   }
 ]
