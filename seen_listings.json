@@ -10907,5 +10907,89 @@
     "zona": "Santutxu-Basarrate, Bilbao",
     "first_seen": "2026-12-31",
     "nota": "Descartado: zona incorrecta (no es ninguno de los 4 barrios objetivo) y solo 2 habitaciones."
+  },
+  {
+    "url": "https://www.avenida155.es/es/propiedad/AVD465",
+    "portal": "Avenida155",
+    "zona": "San Ignacio, Bilbao",
+    "nota": "Descartado: duplicado de vivienda ya vista en Habitaclia/Fotocasa bajo otra URL (298.000e, 3hab/1bano, 82m2, balcon en esquina).",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.avenida155.es/es/propiedad/AVD464",
+    "portal": "Avenida155",
+    "zona": "San Ignacio, Bilbao",
+    "nota": "Descartado: estado RESERVADO, sin balcon/terraza confirmado.",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/2b2bb2e9-7423-4214-a3f2-aeeb3a23b762/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "nota": "Descartado: sin balcon/terraza explicito (descrito como 'semi exterior'); misma unidad (ref. LCBI46345) republicada por varias oficinas.",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/53b169da-3725-4591-ac7f-17867f79247f/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "nota": "Descartado: duplicado de la misma unidad (ref. LCBI46345-1), sin balcon/terraza.",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/erandio/19d93657-752d-452b-b246-99fa82ead424/d",
+    "portal": "Habitaclia",
+    "zona": "Erandio",
+    "nota": "Descartado: duplicado de la misma unidad (ref. LCBI46345), sin balcon/terraza.",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://english.habitaclia.com/buy/mid-floor-flat/artatza-pinueta-pinosolo/leioa/48ab80bf-495d-4316-a726-c20a777a228d/d",
+    "portal": "Habitaclia",
+    "zona": "Artatza-Pinueta-Pinosolo, Leioa",
+    "nota": "Descartado: solo 2 habitaciones (85m2, 320.000e, con terraza).",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/513282-41430677",
+    "portal": "Trovimap",
+    "zona": "Leioa",
+    "nota": "Descartado: precio 1.750.000e muy sobre presupuesto; parece chalet con jardin privado (492m2/5hab).",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-parking-jardin-terraza-ascensor-amueblado-piscina/191762894/d",
+    "portal": "Fotocasa",
+    "zona": "Las Arenas/Santa Ana, Getxo",
+    "nota": "Descartado: precio 890.000e muy sobre presupuesto (vivienda de lujo con piscina).",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/getxo/calefaccion-parking-terraza-trastero-ascensor/191759512/d",
+    "portal": "Fotocasa",
+    "zona": "Las Arenas Centro, Getxo",
+    "nota": "Descartado: precio 1.790.000e (duplex de lujo frente al mar).",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/382244-42176639",
+    "portal": "Trovimap",
+    "zona": "Urban-Galindo, Barakaldo",
+    "nota": "Descartado: sin balcon/terraza explicito. Anomalia: anuncio marcado 'OCUPADO - NO VISITABLE - NO SE PUEDE HIPOTECAR'.",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/430088-42174026",
+    "portal": "Trovimap",
+    "zona": "San Vicente, Barakaldo",
+    "nota": "Descartado: sin balcon/terraza explicito (solo 'fachada ventilada').",
+    "first_seen": "2027-01-02"
+  },
+  {
+    "url": "https://www.trovimap.com/inmueble/475016-42173291",
+    "portal": "Trovimap",
+    "zona": "Centro Algorta, Getxo",
+    "nota": "Descartado: precio 625.000e sobre presupuesto; probable duplicado de otro anuncio de Fotocasa en Telletxe Kalea/Sarrikobaso.",
+    "first_seen": "2027-01-02"
   }
 ]
